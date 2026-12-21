@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: bynk-lang/bynk-dev@ea406243fa3d07c1ab289eb6d1284927fd4ed67a # v1.4.2
         with:
-          version: 0.377.2
+          version: 0.940.0   # bynk-pin
           run: |
             test "$(curl -fsS "$BYNK_DEV_URL/hello/Ada")" = '"Hello, Ada!"'
 ```
